@@ -185,3 +185,6 @@ Lab-2/BRCA_dataset_only_grade.csv
 .venv.nosync/
 Lab-4/data.nosync/
 Lab-4/data
+Lab-4/BRCA_diagnosis_balanced_split.csv
+Lab-3_GNN/BRCA_real_data.npz
+Lab-3_GNN/brca_final_results.csv
