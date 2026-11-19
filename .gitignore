@@ -182,3 +182,6 @@ cython_debug/
 Lab-1/crc_conch_features.npz
 Lab-2/BRCA_dataset_only_diagnosis.csv
 Lab-2/BRCA_dataset_only_grade.csv
+.venv.nosync/
+Lab-4/data.nosync/
+Lab-4/data
